@@ -21,7 +21,7 @@ export default async function Page({ params }) {
       <main id="main" className="page">
         <p className="crumbs"><Link href="/">בית</Link> ‹ <Link href={`/collection/${m.id}/`}>{m.title}</Link> ‹ <span>{item.name}</span></p>
         <article className="product">
-          <img className="big" src={img(item.id)} alt={`${item.name} בצבע ${item.color}, תלויה על קולב`} width="864" height="1152" />
+          <img className="big" src={img(item.id)} alt={`${item.name} בצבע ${item.color}, תלויה על קולב`} width="812" height="1400" />
           <div>
             <h1>{item.name}</h1>
             <p className="price">{item.price} ₪ <small>מחיר לדוגמה</small></p>
