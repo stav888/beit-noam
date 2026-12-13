@@ -1,11 +1,11 @@
 1:"$Sreact.fragment"
-2:"/beit-noam/_next/static/chunks/0wwvpr7xkepn8.js"
+2:"/beit-noam/_next/static/chunks/3aa1jgfopdjp5.js"
 3:I[25954,["$2"],"default"]
 4:I[39756,["$2"],"default"]
 5:I[37457,["$2"],"default"]
 6:I[22016,["$2"],""]
-8:"/beit-noam/_next/static/chunks/0h9az4uwrhqlj.js"
-9:"/beit-noam/_next/static/chunks/3nbqbf5-ql8tu.js"
+8:"/beit-noam/_next/static/chunks/3xtkb7u3viouf.js"
+9:"/beit-noam/_next/static/chunks/30te_3gfzancd.js"
 a:I[97247,["$2","$8","$9"],"default"]
 b:I[97367,["$2"],"OutletBoundary"]
 c:"$Sreact.suspense"
@@ -14,15 +14,15 @@ f:I[97367,["$2"],"$e"]
 11:"MetadataBoundary"
 12:I[97367,["$2"],"$11"]
 14:I[68027,["$2"],"default",1]
-:HL["/beit-noam/_next/static/chunks/2ro2tzfxftkpy.css","style"]
+:HL["/beit-noam/_next/static/chunks/2dtdteg-fe3dy.css","style"]
 :HL["/beit-noam/_next/static/media/1d7209318a5cfb62-s.p.1wvhz6ut8au_x.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/beit-noam/_next/static/media/69f57dd9cdb7b559-s.p.1o88h9hhck-f8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/beit-noam/_next/static/media/af20f594d26ec4fd-s.p.06674-1f_j6ex.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/beit-noam/_next/static/media/f595011b4d8c1509-s.p.0xw0t0hr1xcps.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/beit-noam/assets/room-weekday-tall.webp","image",{"media":"(max-aspect-ratio: 19/20)"}]
 :HL["/beit-noam/assets/room-weekday-wide.webp","image",{"media":"(min-aspect-ratio: 19/20)"}]
-7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","link",null,{"rel":"preload","as":"image","href":"/beit-noam/assets/room-weekday-tall.webp","media":"(max-aspect-ratio: 19/20)"}],["$","link",null,{"rel":"preload","as":"image","href":"/beit-noam/assets/room-weekday-wide.webp","media":"(min-aspect-ratio: 19/20)"}],["$","$La",null,{}]],[["$","script","script-0",{"src":"/beit-noam/_next/static/chunks/0h9az4uwrhqlj.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/beit-noam/_next/static/chunks/3nbqbf5-ql8tu.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":false,"v":null}}]]
-0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/beit-noam/_next/static/chunks/2ro2tzfxftkpy.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/beit-noam/_next/static/chunks/0wwvpr7xkepn8.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"he","dir":"rtl","className":"sj-0cG_variable NMK7iq_variable","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip","children":"דילוג לתוכן"}],["$","$L3",null,{}],["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main","className":"page narrow","children":[["$","h1",null,{"children":"העמוד לא נמצא"}],["$","p",null,{"children":["$","$L6",null,{"href":"/","className":"btn","children":"חזרה לדף הבית"}]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$L13"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$14",[["$","link","0",{"rel":"stylesheet","href":"/beit-noam/_next/static/chunks/2ro2tzfxftkpy.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"Zq52-DVFop5isBMIvTHiW"}
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","link",null,{"rel":"preload","as":"image","href":"/beit-noam/assets/room-weekday-tall.webp","media":"(max-aspect-ratio: 19/20)"}],["$","link",null,{"rel":"preload","as":"image","href":"/beit-noam/assets/room-weekday-wide.webp","media":"(min-aspect-ratio: 19/20)"}],["$","$La",null,{}]],[["$","script","script-0",{"src":"/beit-noam/_next/static/chunks/3xtkb7u3viouf.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/beit-noam/_next/static/chunks/30te_3gfzancd.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/beit-noam/_next/static/chunks/2dtdteg-fe3dy.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/beit-noam/_next/static/chunks/3aa1jgfopdjp5.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"he","dir":"rtl","className":"sj-0cG_variable NMK7iq_variable","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip","children":"דילוג לתוכן"}],["$","$L3",null,{}],["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main","className":"page narrow","children":[["$","h1",null,{"children":"העמוד לא נמצא"}],["$","p",null,{"children":["$","$L6",null,{"href":"/","className":"btn","children":"חזרה לדף הבית"}]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$L13"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$14",[["$","link","0",{"rel":"stylesheet","href":"/beit-noam/_next/static/chunks/2dtdteg-fe3dy.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"LiVcgwCp8uWhq98_M_P7E"}
 10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f0e7"}]]
 15:I[27201,["$2"],"IconMark"]
 d:null
