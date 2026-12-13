@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:"/beit-noam/_next/static/chunks/0wwvpr7xkepn8.js"
+3:I[25954,["$2"],"default"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[22016,["$2"],""]
+a:"/beit-noam/_next/static/chunks/3amfvrtp1v9tg.js"
+b:"/beit-noam/_next/static/chunks/3nbqbf5-ql8tu.js"
+c:I[97247,["$2","$a","$b"],"default"]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+15:I[27201,["$2"],"IconMark"]
+:HL["/beit-noam/_next/static/chunks/3p_8fg6y7hqg3.css","style"]
+:HL["/beit-noam/assets/room-weekday-tall.webp","image",{"media":"(max-aspect-ratio: 19/20)"}]
+:HL["/beit-noam/assets/room-weekday-wide.webp","image",{"media":"(min-aspect-ratio: 19/20)"}]
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","link",null,{"rel":"preload","as":"image","href":"/beit-noam/assets/room-weekday-tall.webp","media":"(max-aspect-ratio: 19/20)"}],["$","link",null,{"rel":"preload","as":"image","href":"/beit-noam/assets/room-weekday-wide.webp","media":"(min-aspect-ratio: 19/20)"}],["$","$Lc",null,{}]],[["$","script","script-0",{"src":"/beit-noam/_next/static/chunks/3amfvrtp1v9tg.js","async":true}],["$","script","script-1",{"src":"/beit-noam/_next/static/chunks/3nbqbf5-ql8tu.js","async":true}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/beit-noam/_next/static/chunks/3p_8fg6y7hqg3.css","precedence":"next"}],["$","script","script-0",{"src":"/beit-noam/_next/static/chunks/0wwvpr7xkepn8.js","async":true}]],["$","html",null,{"lang":"he","dir":"rtl","className":"sj-0cG_variable NMK7iq_variable","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"skip","children":"דילוג לתוכן"}],["$","$L3",null,{}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"id":"main","className":"page narrow","children":[["$","h1",null,{"children":"העמוד לא נמצא"}],["$","p",null,{"children":["$","$L6",null,{"href":"/","className":"btn","children":"חזרה לדף הבית"}]}]]}],[]]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f0e7"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"בית נועם · שמלות צנועות"}],["$","meta","1",{"name":"description","content":"שמלות צנועות ליום חול, לשבת ולשמחות. אתר להדגמה."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"data:,"}],["$","$L15","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$8"}},"u":"$@17","b":"wnCLy3ah2mJOssl-VGNt_"}
+f:null
+8:300
+17:true
+8:C
+7:"$undefined"
+16:"$undefined"
+10:"$undefined"
