@@ -2,6 +2,8 @@ import Link from 'next/link';
 import AddToList from '../../../components/AddToList';
 import Card from '../../../components/Card';
 import Footer from '../../../components/Footer';
+import Grid from '../../../components/Grid';
+import ProductView from '../../../components/ProductView';
 import { ITEMS, byId, byMode, modeById, img } from '../../../lib/data';
 
 export const dynamicParams = false;
@@ -22,7 +24,7 @@ export default async function Page({ params }) {
       <main id="main" className="page">
         <p className="crumbs"><Link href="/">בית</Link> ‹ <Link href={`/collection/${m.id}/`}>{m.title}</Link> ‹ <span>{item.name}</span></p>
         <article className="product">
-          <img className="big" src={img(item.id)} alt={`${item.name} בצבע ${item.color}, תלויה על קולב`} width="812" height="1400" />
+          <ProductView item={item} />
           <div>
             <h1>{item.name}</h1>
             <p className="price">{item.price} ₪ <small>מחיר לדוגמה</small></p>
@@ -42,7 +44,7 @@ export default async function Page({ params }) {
           <Link href={`/dress/${next.id}/`}>{next.name} ←</Link>
         </nav>
         <h2>עוד {m.title}</h2>
-        <div className="grid">{byMode(m.id).filter((x) => x.id !== item.id).map((x) => <Card key={x.id} item={x} />)}</div>
+        <Grid>{byMode(m.id).filter((x) => x.id !== item.id).map((x) => <Card key={x.id} item={x} />)}</Grid>
       </main>
       <Footer />
     </>

@@ -1,6 +1,7 @@
 'use client';
 import { useState } from 'react';
 import Card from './Card';
+import Grid from './Grid';
 
 export default function Catalog({ items }) {
   const [sort, setSort] = useState('featured');
@@ -14,7 +15,7 @@ export default function Catalog({ items }) {
           <option value="down">מחיר: מהגבוה לנמוך</option>
         </select>
       </label>
-      <div className="grid">{list.map((i, n) => <Card key={i.id} item={i} priority={n < 4} />)}</div>
+      <Grid>{list.map((i, n) => <Card key={i.id} item={i} priority={n < 4} />)}</Grid>
     </>
   );
 }

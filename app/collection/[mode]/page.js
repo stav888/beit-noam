@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Catalog from '../../../components/Catalog';
 import Footer from '../../../components/Footer';
+import { AtelierCanvas, Marquee, ScrollLit } from '../../../components/Extras';
 import { MODES, modeById, byMode, img } from '../../../lib/data';
 
 export const dynamicParams = false;
@@ -19,6 +20,7 @@ export default async function Page({ params }) {
       <main id="main" className="page">
         <div className="banner" style={{ backgroundImage: `url(${img(m.bg)})` }}>
           <div><h1>{m.title}</h1><p>{m.line}</p></div>
+          <AtelierCanvas mode={m.id} />
         </div>
         <Catalog key={m.id} items={byMode(m.id)} />
         <nav className="pager" aria-label="עמודי הקולקציה">
@@ -28,6 +30,11 @@ export default async function Page({ params }) {
           ))}
           {i < MODES.length - 1 ? <Link href={`/collection/${MODES[i + 1].id}/`}>הבא ←</Link> : <span aria-disabled="true">הבא ←</span>}
         </nav>
+        <Marquee words={[...new Set(byMode(m.id).map((x) => x.fabric)), 'בטנה מלאה', 'שרוול ארוך', 'אורך מקסי']} />
+        <section className="atelier-story" aria-labelledby="story">
+          <h2 id="story">מהסדנה</h2>
+          <ScrollLit text="כל שמלה מתחילה בגליל בד ובסליל חוט. בוחרים בד אטום שנופל ברכות, מוסיפים בטנה מלאה, ותופרים שרוול ארוך וצווארון שנשאר במקומו. כך נוצרת שמלה שנוח ללבוש מהבוקר ועד הערב." />
+        </section>
       </main>
       <Footer />
     </>

@@ -7,7 +7,7 @@ export const metadata = { title: 'מדריך מידות', description: 'איך �
 export default function Page() {
   return (
     <>
-      <main id="main" className="page narrow">
+      <main id="main" className="page mid">
         <h1>מדריך מידות</h1>
         <p>מודדים בסרט מדידה רפוי, מעל בגד דק. כל המידות בס״מ.</p>
         <div className="panelbox"><SizeCalc /></div>

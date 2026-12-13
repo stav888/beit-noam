@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import AddToList from './AddToList';
+import Dress3D from './Dress3D';
 import { img } from '../lib/data';
 
 // Close-ups are the same photograph, enlarged: what you see is the dress itself.
@@ -10,7 +11,8 @@ const SPOTS = [
   { id: 'neck', label: 'צווארון', x: 50, y: 15, z: 3 },
   { id: 'cuff', label: 'שרוול', x: 24, y: 47, z: 3 },
   { id: 'fabric', label: 'הבד', x: 50, y: 62, z: 4 },
-  { id: 'hem', label: 'שוליים', x: 50, y: 92, z: 2.6 }
+  { id: 'hem', label: 'שוליים', x: 50, y: 92, z: 2.6 },
+  { id: '3d', label: 'סיבוב 3D', x: 50, y: 50, z: 1 }
 ];
 
 export default function Inspect({ item, onClose, onStep }) {
@@ -23,7 +25,7 @@ export default function Inspect({ item, onClose, onStep }) {
     const d = dialog.current;
     if (!d.open) d.showModal();
   }, []);
-  useEffect(() => { setSpot(SPOTS[0]); setLens(null); }, [item.id]);
+  useEffect(() => { setSpot((s) => (s.id === '3d' ? s : SPOTS[0])); setLens(null); }, [item.id]);
 
   const move = (e) => {
     const r = stage.current.querySelector('.figure').getBoundingClientRect();
@@ -37,13 +39,13 @@ export default function Inspect({ item, onClose, onStep }) {
     <dialog ref={dialog} className="inspect" onClose={onClose} aria-labelledby="inspect-name">
       <button type="button" className="close" onClick={() => dialog.current.close()} aria-label="חזרה למתלה">✕</button>
       <div ref={stage} className="stage" onPointerMove={move} onPointerDown={move} onPointerLeave={() => setLens(null)}>
-        <div className="figure">
+        {spot.id === '3d' ? <Dress3D item={item} className="figure f3d" /> : <div className="figure">
           <img
             key={item.id} src={img(item.id)} alt={`${item.name} בצבע ${item.color}, תקריב: ${spot.label}`} width="812" height="1400" draggable="false"
             style={{ transformOrigin: `${spot.x}% ${spot.y}%`, transform: `translate(${50 - spot.x}%, ${spot.z === 1 ? 0 : 50 - spot.y}%) scale(${spot.z})` }}
           />
           {lens && <span className="lens" aria-hidden="true" style={{ left: `${lens.x}%`, top: `${lens.y}%`, backgroundImage: `url(${img(item.id)})`, backgroundPosition: `${lens.x}% ${lens.y}%` }} />}
-        </div>
+        </div>}
         <div className="spots" role="group" aria-label="תקריבים">
           {SPOTS.map((s) => <button key={s.id} type="button" aria-pressed={s.id === spot.id} onClick={() => { setSpot(s); setLens(null); }}>{s.label}</button>)}
         </div>
