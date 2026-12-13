@@ -1,0 +1,34 @@
+import Link from 'next/link';
+import Catalog from '../../../components/Catalog';
+import Footer from '../../../components/Footer';
+import { MODES, modeById, byMode, img } from '../../../lib/data';
+
+export const dynamicParams = false;
+export const generateStaticParams = () => MODES.map((m) => ({ mode: m.id }));
+export async function generateMetadata({ params }) {
+  return { title: modeById[(await params).mode].title };
+}
+
+export default async function Page({ params }) {
+  const { mode } = await params;
+  const i = MODES.findIndex((m) => m.id === mode);
+  const m = MODES[i];
+  return (
+    <>
+      <main id="main" className="page">
+        <div className="banner" style={{ backgroundImage: `url(${img(m.bg)})` }}>
+          <div><h1>{m.title}</h1><p>{m.line}</p></div>
+        </div>
+        <Catalog key={m.id} items={byMode(m.id)} />
+        <nav className="pager" aria-label="עמודי הקולקציה">
+          {i > 0 ? <Link href={`/collection/${MODES[i - 1].id}/`}>→ הקודם</Link> : <span aria-disabled="true">→ הקודם</span>}
+          {MODES.map((x, n) => (
+            <Link key={x.id} href={`/collection/${x.id}/`} aria-current={n === i ? 'page' : undefined} aria-label={`עמוד ${n + 1}: ${x.label}`}>{n + 1}</Link>
+          ))}
+          {i < MODES.length - 1 ? <Link href={`/collection/${MODES[i + 1].id}/`}>הבא ←</Link> : <span aria-disabled="true">הבא ←</span>}
+        </nav>
+      </main>
+      <Footer />
+    </>
+  );
+}
