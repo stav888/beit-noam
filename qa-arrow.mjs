@@ -1,0 +1,11 @@
+import { chromium } from 'playwright-core';
+const b = await chromium.launch({ channel: 'chrome' });
+const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
+await p.goto('http://127.0.0.1:4607/beit-noam/dress/wk1/', { waitUntil: 'networkidle' });
+await p.getByRole('radio', { name: '40', exact: true }).click();
+await p.keyboard.press('ArrowLeft');
+const left = await p.evaluate(() => ({ on: document.activeElement.textContent, checked: [...document.querySelectorAll('[role=radio]')].find((e) => e.getAttribute('aria-checked') === 'true')?.textContent }));
+await p.keyboard.press('ArrowRight');
+const right = await p.evaluate(() => ({ on: document.activeElement.textContent, checked: [...document.querySelectorAll('[role=radio]')].find((e) => e.getAttribute('aria-checked') === 'true')?.textContent }));
+console.log(JSON.stringify({ left, right }));
+await b.close();
