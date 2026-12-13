@@ -262,3 +262,8 @@ th, td { padding: 10px 6px; border: 1px solid var(--line); }
   .marquee .track { animation: none; flex-wrap: wrap; width: auto; }
   .marquee .dup { display: none; }
 }
+
+/* live photo with depth */
+.d3.live canvas { cursor: ew-resize; }
+.d3.live canvas:active { cursor: ew-resize; }
+
