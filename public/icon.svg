@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="בית נועם">
+  <rect width="64" height="64" rx="14" fill="#6b2d55"/>
+  <path d="M32 26v-4.5a5.2 5.2 0 0 1 10.4 0" fill="none" stroke="#f6f0e7" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M32 26 12.5 43.5h39L32 26z" fill="none" stroke="#f6f0e7" stroke-width="4.2" stroke-linejoin="round"/>
+</svg>

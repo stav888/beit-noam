@@ -2,7 +2,7 @@ import MyList from '../../components/MyList';
 import InquiryForm from '../../components/InquiryForm';
 import Footer from '../../components/Footer';
 
-export const metadata = { title: 'הרשימה שלי' };
+export const metadata = { title: 'הרשימה שלי', description: 'השמלות ששמרת בבית נועם, להשוואה זו לצד זו ולפנייה לחנות.' };
 
 export default function Page() {
   return (

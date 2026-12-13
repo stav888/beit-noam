@@ -6,7 +6,8 @@ import { MODES, modeById, byMode, img } from '../../../lib/data';
 export const dynamicParams = false;
 export const generateStaticParams = () => MODES.map((m) => ({ mode: m.id }));
 export async function generateMetadata({ params }) {
-  return { title: modeById[(await params).mode].title };
+  const m = modeById[(await params).mode];
+  return { title: m.title, description: `${m.title} בבית נועם: ${m.line}` };
 }
 
 export default async function Page({ params }) {

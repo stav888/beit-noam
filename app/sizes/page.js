@@ -2,7 +2,7 @@ import SizeCalc from '../../components/SizeCalc';
 import Footer from '../../components/Footer';
 import { SIZES } from '../../lib/data';
 
-export const metadata = { title: 'מדריך מידות' };
+export const metadata = { title: 'מדריך מידות', description: 'איך מודדים היקף חזה וגובה, איזו מידה מתאימה ואורך שמלה: מדריך וטבלת מידות.' };
 
 export default function Page() {
   return (

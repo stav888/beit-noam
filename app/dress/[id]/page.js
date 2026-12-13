@@ -7,7 +7,8 @@ import { ITEMS, byId, byMode, modeById, img } from '../../../lib/data';
 export const dynamicParams = false;
 export const generateStaticParams = () => ITEMS.map((i) => ({ id: i.id }));
 export async function generateMetadata({ params }) {
-  return { title: byId[(await params).id].name };
+  const item = byId[(await params).id];
+  return { title: item.name, description: `${item.name} בצבע ${item.color}, ${item.fabric}. ${item.blurb}` };
 }
 
 export default async function Page({ params }) {

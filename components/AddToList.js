@@ -9,9 +9,18 @@ export default function AddToList({ id }) {
   const [hint, setHint] = useState(false);
   const { has, add } = useList();
   const added = size && has(id, size);
+  const key = (e) => {
+    const d = { ArrowLeft: 1, ArrowDown: 1, ArrowRight: -1, ArrowUp: -1 }[e.key];
+    if (!d) return;
+    e.preventDefault();
+    const n = (SIZES.findIndex((s) => s.size === size) + d + SIZES.length) % SIZES.length;
+    setSize(SIZES[n].size);
+    setHint(false);
+    e.currentTarget.children[n].focus();
+  };
   return (
     <div>
-      <div className="sizes" role="radiogroup" aria-label="בחירת מידה">
+      <div className="sizes" role="radiogroup" aria-label="בחירת מידה" onKeyDown={key}>
         {SIZES.map((s) => (
           <button key={s.size} type="button" role="radio" aria-checked={size === s.size} onClick={() => { setSize(s.size); setHint(false); }}>{s.size}</button>
         ))}
