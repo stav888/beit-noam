@@ -5,4 +5,4 @@
 :HL["/beit-noam/_next/static/media/f595011b4d8c1509-s.p.0xw0t0hr1xcps.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"list","h":96,"c":"$Q2"}]]
-0:{"b":"LiVcgwCp8uWhq98_M_P7E","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"P8WUg2HnqEt1H4vTXc-on","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
